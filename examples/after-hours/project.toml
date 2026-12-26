@@ -3,4 +3,4 @@ work = "rainbox"
 title = "雨量計の封筒"
 chapters = ["c01", "c02"]
 indent = "narration"
-forbidden = ["仮置き表現"]
+forbidden = ["仮置き表現", "口角がわずかに上が", "目に複雑な感情が一瞬よぎ", "大きく息を吸", "勝ったつもりか", "空気が一瞬凍りつ", "冷笑"]

@@ -23,6 +23,10 @@ nihongo-Novelistは、この三つの情報を分けて扱います。
 同梱スクリプトはすべて読み取り専用で、検証結果や候補を標準出力に返すだけです。
 原稿や設定ファイルを書き換えるのは、作者の許可を受けた追記だけです。
 
+会話まわりは三つの仕組みで支えます。人物の声の特徴は settings の声カード
+（任意の voices.toml）にまとめ、会話の書き方は draft の会話原則を参照し、
+AI が書きがちな決まり文句は settings の本文チェックの禁止語で拾います。
+
 ## 準備
 
 1. Python 3.11 以上を用意します（標準ライブラリだけで動き、追加のインストールは不要です）。
@@ -70,7 +74,8 @@ readability と revision と proofread は、執筆とは独立に使えます�
 
 ## 仕様
 
-- [設定の形式](skills/nihongo-novelist-settings/references/schema.md)
+- [設定の形式](skills/nihongo-novelist-settings/references/schema.md)（声カードの形式も含む）
+- [会話の原則](skills/nihongo-novelist-draft/references/dialogue.md)
 - [記入例（作例『雨量計の封筒』）](examples/after-hours/project.toml) と [改稿前後の例](examples/before.txt)
 - [検証とゲートの仕様](docs/validation.md)
 - [改稿分析の案内](docs/revision-patterns.md)

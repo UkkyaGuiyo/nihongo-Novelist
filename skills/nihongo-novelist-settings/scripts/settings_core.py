@@ -103,6 +103,23 @@ FIELDS = {
                "chapter": identifier, "detail": string}, {}),
 }
 DECISION = {"id": identifier, "seq": positive, "evidence": string, "confirm": ids, "reject": ids, "retire": ids}
+VOICE = {"owner": identifier, "style": string, "never": strings, "habit": strings,
+         "pressure": string, "goal": string}
+
+
+def validate_voices(root, persons):
+    # 声カード（voices.toml）は任意。承認履歴の対象ではなく、型と参照だけを検証する。
+    path = root / "voices.toml"
+    if not path.exists():
+        return
+    data = read_toml(path)
+    shape(data, {"voices": lambda x: isinstance(x, list)}, {}, "voices.toml")
+    owners = set()
+    for row in data["voices"]:
+        shape(row, VOICE, {}, "voices.toml")
+        require(row["owner"] not in owners, f"voices.toml: 声カードが重複 {row['owner']}")
+        owners.add(row["owner"])
+        require(row["owner"] in persons, f"voices.toml: 未知の人物 {row['owner']}")
 
 
 def dependencies(row):
@@ -221,6 +238,9 @@ def load(root):
                 require(status.get(target) == old, f"{rid}: {target} は {old} ではない")
                 status[target] = new
         confirmed_invariants(records, status)
+    persons = {row["owner"] for row in records.values() if row["kind"] == "fact" and "owner" in row}
+    persons |= {row["who"] for row in records.values() if row["kind"] == "mind"}
+    validate_voices(root, persons)
     return project, groups, decisions, records, status
 
 

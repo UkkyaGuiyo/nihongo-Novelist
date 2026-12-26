@@ -9,6 +9,8 @@ license: MIT
 書く範囲は作者が指定した場面まで。次の展開を決める権限は作者にある。
 「点検だけ」「誤字を拾って」など校正だけの依頼は nihongo-novelist-proofread へ委譲し、指摘だけを返す。
 設計だけを求められたときは nihongo-novelist-plan の担当範囲を案内する。
+会話の多い場面では、着手前に references/dialogue.md（会話の原則）を確認し、
+声カード（settings の voices.toml）があればその人物の声の正本にする。
 
 ## どこに立って書くか
 
