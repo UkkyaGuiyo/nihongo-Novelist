@@ -1,0 +1,38 @@
+[[records]]
+id = "S01"
+seq = 7
+kind = "scene"
+source = "架空の場面案 c01"
+chapter = "c01"
+scene = "arrival"
+at = 20
+order = 10
+pov = "mina"
+cast = ["mina"]
+focus = ["envelope.sender", "mina.item"]
+threads = ["T01"]
+summary = "ミナは箱を開け、封筒を見つける"
+
+[[records]]
+id = "R01"
+seq = 10
+kind = "reveal"
+source = "架空の初稿 c02・後半"
+fact = "F01"
+chapter = "c02"
+order = 20
+
+[[records]]
+id = "S02"
+seq = 12
+kind = "scene"
+source = "架空の場面案 c02"
+chapter = "c02"
+scene = "return"
+at = 30
+order = 20
+pov = "omniscient"
+cast = ["mina"]
+focus = ["envelope.sender", "mina.item"]
+threads = ["T01"]
+summary = "鍵の返却後、読者に署名を見せる"

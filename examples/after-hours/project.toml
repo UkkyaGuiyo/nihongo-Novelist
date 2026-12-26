@@ -1,0 +1,6 @@
+schema = 1
+work = "rainbox"
+title = "雨量計の封筒"
+chapters = ["c01", "c02"]
+indent = "narration"
+forbidden = ["仮置き表現"]

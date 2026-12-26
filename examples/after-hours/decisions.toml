@@ -1,0 +1,15 @@
+[[decisions]]
+id = "D01"
+seq = 8
+evidence = "架空の作者承認 A・第1章の6項目"
+confirm = ["F01", "F02", "F10", "M01", "T01", "S01"]
+reject = []
+retire = []
+
+[[decisions]]
+id = "D02"
+seq = 13
+evidence = "架空の作者承認 B・第2章の4項目"
+confirm = ["F11", "R01", "C01", "S02"]
+reject = []
+retire = []

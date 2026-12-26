@@ -1,0 +1,33 @@
+[[records]]
+id = "F10"
+seq = 4
+kind = "fact"
+source = "架空の設定メモ・3"
+form = "state"
+key = "mina.item"
+owner = "mina"
+at = 0
+value = "真鍮の鍵"
+
+[[records]]
+id = "M01"
+seq = 5
+kind = "mind"
+source = "架空の初稿 c01・前半"
+who = "mina"
+fact = "F01"
+at = 20
+mode = "mistaken"
+belief = "配達員"
+basis = "封筒の消印を見誤った"
+
+[[records]]
+id = "F11"
+seq = 9
+kind = "fact"
+source = "架空の初稿 c02・前半"
+form = "state"
+key = "mina.item"
+owner = "mina"
+at = 30
+value = "鍵は観測所へ返した"

@@ -1,0 +1,30 @@
+[[records]]
+id = "F01"
+seq = 1
+kind = "fact"
+source = "架空の設定メモ・1"
+form = "event"
+key = "envelope.sender"
+at = 10
+value = "観測所の旧職員"
+
+[[records]]
+id = "F02"
+seq = 2
+kind = "fact"
+source = "架空の設定メモ・2"
+form = "state"
+key = "station.open"
+at = 0
+value = "観測所は毎週木曜に開く"
+always = true
+
+[[records]]
+id = "F03"
+seq = 3
+kind = "fact"
+source = "架空の初稿 c01・末尾"
+form = "state"
+key = "envelope.contents"
+at = 20
+value = "中身は古い地図"

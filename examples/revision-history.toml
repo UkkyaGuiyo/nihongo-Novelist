@@ -1,0 +1,20 @@
+schema = 1
+decisions = []
+
+[[observations]]
+id = "O01"
+work = "rainbox"
+narrator = "mina"
+register = "narration"
+pattern = "combine_observation"
+scene = "c01_arrival"
+category = "compression"
+hypothesis = "同一の物を連続して説明する箇所で、内容を一文にまとめる"
+before_sha256 = "df32a6213aaf97ed770aad1773c5c636f345925fe497c4cd5099b1f0650c2d6a"
+after_sha256 = "bbfa41b130beca453e21308ba0e84462ec127e10eab7016d88575c416376de46"
+source = "架空例：同じ作者が両版を作成し分析を許可したものとして扱う"
+evidence = "before.txt 1–2行 / after.txt 1行"
+support = 1
+counter = 0
+unchanged = 0
+uncertain = 0

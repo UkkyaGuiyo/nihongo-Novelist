@@ -1,0 +1,23 @@
+[[records]]
+id = "T01"
+seq = 6
+kind = "thread"
+source = "架空の初稿 c01・前半"
+role = "promise"
+order = 10
+chapter = "c01"
+cue = "雨量計の箱に封筒がある"
+question = "誰が封筒を置いたのか"
+due = 20
+
+[[records]]
+id = "C01"
+seq = 11
+kind = "close"
+source = "架空の初稿 c02・後半"
+thread = "T01"
+outcome = "paid"
+order = 20
+chapter = "c02"
+detail = "旧職員の署名が読者に見える"
+needs = ["F01"]
