@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "work": "last-bell",
+  "log": [
+    {
+      "kind": "fact",
+      "id": "F01",
+      "source": "設定案 v1・閉館日",
+      "form": "event",
+      "key": "bell.after-close.ringer",
+      "at": 100,
+      "value": "律"
+    },
+    {
+      "kind": "mind",
+      "id": "M01",
+      "source": "第1話 v2・売店",
+      "who": "千帆",
+      "fact": "F01",
+      "at": 110,
+      "mode": "mistaken",
+      "belief": "父",
+      "basis": "父がいつも鳴らしたのと同じ間を聞いた"
+    },
+    {
+      "kind": "mind",
+      "id": "M02",
+      "source": "設定案 v1・閉館日",
+      "who": "律",
+      "fact": "F01",
+      "at": 100,
+      "mode": "knows",
+      "basis": "自分でベルを押した"
+    },
+    {
+      "kind": "thread",
+      "id": "P01",
+      "source": "第1話 v2・売店",
+      "role": "promise",
+      "order": 10,
+      "cue": "閉館後に鳴る二度のベル",
+      "question": "誰が鳴らしたのか",
+      "due": 40
+    },
+    {
+      "kind": "thread",
+      "id": "T01",
+      "source": "第1話 v2・売店",
+      "role": "texture",
+      "order": 10,
+      "cue": "半券の青いインクが親指に残る"
+    },
+    {
+      "kind": "decision",
+      "id": "D01",
+      "evidence": "作例用の架空の作者指示 A・設定と演出の5件を指定",
+      "approve": ["F01", "M01", "M02", "P01", "T01"],
+      "reject": [],
+      "retire": []
+    },
+    {
+      "kind": "fact",
+      "id": "F02",
+      "source": "第1話 v3・売店末尾",
+      "form": "event",
+      "key": "shop.shutter.extra-lift",
+      "at": 120,
+      "value": "千帆が十センチ上げた"
+    },
+    {
+      "kind": "close",
+      "id": "C01",
+      "source": "第3話 v1・映写室",
+      "thread": "P01",
+      "outcome": "paid",
+      "order": 30,
+      "detail": "読者にだけ、ベルから律の指が離れるところを見せる",
+      "needs": ["F01"]
+    },
+    {
+      "kind": "mind",
+      "id": "M03",
+      "source": "第4話 v1・ロビー",
+      "who": "千帆",
+      "fact": "F01",
+      "at": 200,
+      "mode": "knows",
+      "basis": "律から直接聞き、当夜の録画も確認した"
+    }
+  ]
+}
